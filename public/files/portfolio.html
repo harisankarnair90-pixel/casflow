@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Harisankar Sreekumar Nair</title>
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@700;800&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet"/>
+  <style>
+    *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+
+    :root {
+      --bg: #08080f;
+      --card: #111120;
+      --border: #1e1e32;
+      --accent: #6366f1;
+      --accent2: #a855f7;
+      --text: #e0e0f0;
+      --muted: #52527a;
+      --green: #10b981;
+    }
+
+    body {
+      background: var(--bg);
+      color: var(--text);
+      font-family: 'DM Sans', sans-serif;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 60px 24px;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 640px;
+      display: flex;
+      flex-direction: column;
+      gap: 48px;
+    }
+
+    /* INTRO */
+    .intro-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 12px;
+      color: #a78bfa;
+      margin-bottom: 18px;
+      letter-spacing: 0.5px;
+    }
+    .intro-badge::before {
+      content: '';
+      width: 7px; height: 7px;
+      border-radius: 50%;
+      background: var(--green);
+      animation: pulse 2s infinite;
+    }
+    @keyframes pulse {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.3; }
+    }
+    .intro h1 {
+      font-family: 'Syne', sans-serif;
+      font-size: 42px;
+      font-weight: 800;
+      letter-spacing: -1.5px;
+      line-height: 1.05;
+      margin-bottom: 10px;
+    }
+    .intro h1 span {
+      background: linear-gradient(135deg, var(--accent), var(--accent2));
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+    .intro .role {
+      font-size: 15px;
+      color: var(--muted);
+      font-weight: 400;
+      margin-bottom: 18px;
+    }
+    .intro .role strong { color: #8080aa; font-weight: 500; }
+    .intro .bio {
+      font-size: 15px;
+      color: #5a5a7a;
+      line-height: 1.8;
+    }
+
+    /* DIVIDER */
+    .divider {
+      width: 100%;
+      height: 1px;
+      background: var(--border);
+    }
+
+    /* SKILLS */
+    .section-label {
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: 2.5px;
+      text-transform: uppercase;
+      color: var(--muted);
+      margin-bottom: 18px;
+    }
+    .skills-wrap {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+    .skill {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 8px 16px;
+      font-size: 13px;
+      font-weight: 500;
+      color: var(--text);
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .skill-dot {
+      width: 7px; height: 7px;
+      border-radius: 50%;
+      flex-shrink: 0;
+    }
+
+    /* CONTACT */
+    .contact-list {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+    .contact-item {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      text-decoration: none;
+      color: var(--text);
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 14px 18px;
+    }
+    .contact-icon {
+      font-size: 18px;
+      width: 36px;
+      text-align: center;
+      flex-shrink: 0;
+    }
+    .contact-meta { display: flex; flex-direction: column; gap: 2px; }
+    .contact-meta span:first-child {
+      font-size: 10px;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      color: var(--muted);
+    }
+    .contact-meta span:last-child { font-size: 14px; font-weight: 500; }
+
+    /* FOOTER */
+    footer {
+      text-align: center;
+      font-size: 12px;
+      color: #2e2e48;
+      margin-top: 8px;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+
+    <!-- INTRO -->
+    <div class="intro">
+      <div class="intro-badge">BTech Computer Science &amp; Engineering · VIT Vellore</div>
+      <h1>Harisankar<br/><span>Sreekumar Nair</span></h1>
+      <p class="role"><strong>CS Student</strong> · Builder · Photographer</p>
+      <p class="bio">
+        Passionate about building clean web experiences and writing efficient code. I work across the stack — from React interfaces to Python scripts and C-level systems. When I'm not coding, I'm behind a camera.
+      </p>
+    </div>
+
+    <div class="divider"></div>
+
+    <!-- SKILLS -->
+    <div>
+      <div class="section-label">Skills</div>
+      <div class="skills-wrap">
+        <div class="skill"><span class="skill-dot" style="background:#f97316"></span>HTML</div>
+        <div class="skill"><span class="skill-dot" style="background:#3b82f6"></span>CSS</div>
+        <div class="skill"><span class="skill-dot" style="background:#f59e0b"></span>JavaScript</div>
+        <div class="skill"><span class="skill-dot" style="background:#6366f1"></span>React.js</div>
+        <div class="skill"><span class="skill-dot" style="background:#10b981"></span>Python</div>
+        <div class="skill"><span class="skill-dot" style="background:#ec4899"></span>Java</div>
+        <div class="skill"><span class="skill-dot" style="background:#a855f7"></span>C</div>
+        <div class="skill"><span class="skill-dot" style="background:#64748b"></span>C++</div>
+        <div class="skill"><span class="skill-dot" style="background:#f97316"></span>Photography</div>
+      </div>
+    </div>
+
+    <div class="divider"></div>
+
+    <!-- CONTACT -->
+    <div>
+      <div class="section-label">Contact</div>
+      <div class="contact-list">
+        <a href="mailto:harisofficial1121l@gmail.com" class="contact-item">
+          <span class="contact-icon">📧</span>
+          <div class="contact-meta">
+            <span>Email</span>
+            <span>harisofficial1121l@gmail.com</span>
+          </div>
+        </a>
+        <a href="https://www.linkedin.com/in/harisankar-nair" target="_blank" class="contact-item">
+          <span class="contact-icon">💼</span>
+          <div class="contact-meta">
+            <span>LinkedIn</span>
+            <span>linkedin.com/in/harisankar-nair</span>
+          </div>
+        </a>
+        <a href="https://github.com/harisankarnair90-pixel" target="_blank" class="contact-item">
+          <span class="contact-icon">🐙</span>
+          <div class="contact-meta">
+            <span>GitHub</span>
+            <span>harisankarnair90-pixel</span>
+          </div>
+        </a>
+      </div>
+    </div>
+
+    <footer>© 2026 Harisankar Sreekumar Nair</footer>
+
+  </div>
+</body>
+</html>
